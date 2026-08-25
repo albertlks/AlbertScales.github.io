@@ -4,7 +4,7 @@ type: project
 title: "Digits"
 image: img/githubIcon1.png
 date: 2025
-published: true
+published: false
 labels:
   - First Project
   - Nextjs

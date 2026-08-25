@@ -4,7 +4,7 @@ type: project
 image: img/Screenshot 2025-09-03 at 19-10-05 google sheets - Google Search.png
 title: "Budget Manager"
 date: 2024
-published: true
+published: false
 labels:
   - Planning
 summary: "How I managed my finances as a young college student."
