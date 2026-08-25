@@ -3,7 +3,7 @@ layout: essay
 type: essay
 title: My Reflection
 date: 2025-12-18
-published: true
+published: false
 labels:
   - Reflection
   - Computer Science

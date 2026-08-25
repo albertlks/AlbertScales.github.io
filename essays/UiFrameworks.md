@@ -4,7 +4,7 @@ type: essay
 title: Our Savior, Bootstrap 5
 # All dates must be YYYY-MM-DD format!
 date: 2025-10-09
-published: true
+published: false
 labels:
   - HTML
   - Computer Science

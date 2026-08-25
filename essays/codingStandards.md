@@ -3,7 +3,7 @@ layout: essay
 type: essay
 title: "From Messy Errors to Clean Code"
 date: 2025-09-25
-published: true
+published: false
 labels:
   - Coding
   - Programming
